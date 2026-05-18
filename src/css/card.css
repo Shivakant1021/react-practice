@@ -1,0 +1,21 @@
+.card-main {
+    width: 380px;
+    height: 300px;
+    border: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 25px;
+    color: #111;
+}
+
+p {
+    color: #111;
+    font-size: 18px;
+    text-align: center;
+}
